@@ -1,6 +1,6 @@
 ## Welcome!
 
-To use, clone the repository to a local storage location.
+To use, clone the repository to a local location.
 
 Ensure you have node installed to use npm.
 
