@@ -1,6 +1,6 @@
 ## Welcome!
 
-To use, clone the repository to a local location.
+Fork the project, re-naming it as required, and clone the repository to a local location.
 
 Ensure you have node installed to use npm.
 
