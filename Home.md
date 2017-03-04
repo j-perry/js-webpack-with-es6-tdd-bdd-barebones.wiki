@@ -1,4 +1,4 @@
-Welcome to the js-webpack-with-es6-tdd-bdd-barebones wiki!
+## Welcome!
 
 To use, clone the repository to a local storage location.
 
